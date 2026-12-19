@@ -31,6 +31,8 @@ github.com/go-ozzo/ozzo-validation/v4 v4.5.0 h1:ay87N+5vSsdBVMtEAUtP76cJL/I6Yjmh
 github.com/go-ozzo/ozzo-validation/v4 v4.5.0/go.mod h1:zGDObjgC33S3GGdAiAVanGqqA3MH5HdlxH9wPeCL88E=
 github.com/go-ozzo/ozzo-validation/v4 v4.6.0 h1:r/2kih3srbLPooAVtfqP5LrkQ+ydUibzOmEjq3NZiKk=
 github.com/go-ozzo/ozzo-validation/v4 v4.6.0/go.mod h1:zGDObjgC33S3GGdAiAVanGqqA3MH5HdlxH9wPeCL88E=
+github.com/go-ozzo/ozzo-validation/v4 v4.7.0 h1:YA6QTZvnqZrTq34HrlYvZq8tLXJ1h4gEY1t6lUv0GEs=
+github.com/go-ozzo/ozzo-validation/v4 v4.7.0/go.mod h1:zGDObjgC33S3GGdAiAVanGqqA3MH5HdlxH9wPeCL88E=
 github.com/go-sql-driver/mysql v1.4.1/go.mod h1:zAC/RDZ24gD3HViQzih4MyKcchzm+sOG5ZlKdlhCg5w=
 github.com/go-sql-driver/mysql v1.8.0 h1:UtktXaU2Nb64z/pLiGIxY4431SJ4/dR5cjMmlVHgnT4=
 github.com/go-sql-driver/mysql v1.8.0/go.mod h1:wEBSXgmK//2ZFJyE+qWnIsVGmvmEKlqwuVSjsCm7DZg=
